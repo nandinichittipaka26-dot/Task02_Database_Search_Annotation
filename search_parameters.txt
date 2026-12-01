@@ -1,0 +1,28 @@
+PROJECT: Database Search and Annotation
+
+QUERY INFORMATION:
+Query: Human mitochondrial COX1 gene
+Accession: NC_012920.1
+Coordinates: 5904-7445
+Sequence Length: 1542 bp
+Format: FASTA
+
+DATABASE SEARCH:
+Tool: NCBI BLAST
+Program: BLASTn
+Database: Nucleotide collection (nr/nt)
+Algorithm: Megablast
+
+RESULTS:
+Total BLAST hits: 101
+Top hit identity: 100%
+Alignment length: 1542 bp
+Mismatches: 0
+Gaps: 0
+E-value: 0.0
+Bit Score: 2848
+
+ANNOTATION:
+Top 5 accession records retrieved from NCBI.
+Organism: Homo sapiens
+
